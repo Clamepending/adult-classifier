@@ -1,0 +1,10 @@
+{
+  "variant": "model_diversification",
+  "seed": 4,
+  "val_auc": 0.9203244125970332,
+  "val_f1": 0.6905552918841955,
+  "val_acc": 0.86651653188658,
+  "n_train": 39073,
+  "n_val": 9769,
+  "fit_seconds": 1.278330334
+}

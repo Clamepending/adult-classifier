@@ -1,0 +1,17 @@
+{
+  "variant": "model_diversification",
+  "n_seeds": 5,
+  "val_auc_mean": 0.9185032150359872,
+  "val_auc_std": 0.0024162946620421293,
+  "val_f1_mean": 0.6861542672606464,
+  "val_f1_std": 0.008640079046489115,
+  "val_acc_mean": 0.8658613983007474,
+  "val_acc_std": 0.00271082704530075,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}
