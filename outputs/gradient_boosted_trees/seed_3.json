@@ -1,0 +1,10 @@
+{
+  "variant": "gradient_boosted_trees",
+  "seed": 3,
+  "val_auc": 0.9261033558927476,
+  "val_f1": 0.7059645852749301,
+  "val_acc": 0.8708158460436073,
+  "n_train": 39073,
+  "n_val": 9769,
+  "fit_seconds": 0.9417610409999999
+}
