@@ -1,0 +1,10 @@
+{
+  "variant": "feature_engineering",
+  "seed": 1,
+  "val_auc": 0.9302325909344008,
+  "val_f1": 0.720537161379949,
+  "val_acc": 0.8764459002968574,
+  "n_train": 39073,
+  "n_val": 9769,
+  "fit_seconds": 1.0927299160000001
+}
