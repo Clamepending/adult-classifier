@@ -1,0 +1,18 @@
+{
+  "variant": "gbt_hparam_tune",
+  "seed": 4,
+  "val_auc": 0.9289735598875495,
+  "val_f1": 0.7120586886749197,
+  "val_acc": 0.8714300337803256,
+  "n_train": 39073,
+  "n_val": 9769,
+  "fit_seconds": 5.484531292000001,
+  "best_params": {
+    "clf__min_samples_leaf": 50,
+    "clf__max_leaf_nodes": 15,
+    "clf__max_iter": 300,
+    "clf__learning_rate": 0.1,
+    "clf__l2_regularization": 1.0
+  },
+  "best_cv_score": 0.9273885500055586
+}

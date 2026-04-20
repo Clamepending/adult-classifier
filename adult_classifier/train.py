@@ -40,6 +40,11 @@ def run(variant: str, seed: int, outdir: str) -> dict:
         "n_val": int(len(y_val)),
         "fit_seconds": float(fit_s),
     }
+    if hasattr(pipe, "best_params_"):
+        metrics["best_params"] = {k: (v if isinstance(v, (int, float, str, bool)) else str(v))
+                                   for k, v in pipe.best_params_.items()}
+    if hasattr(pipe, "best_score_"):
+        metrics["best_cv_score"] = float(pipe.best_score_)
 
     out = Path(outdir) / variant
     out.mkdir(parents=True, exist_ok=True)
